@@ -71,7 +71,7 @@ function App() {
             <div className="absolute bottom-20 left-20 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
             <div className="relative">
-              <div className="fade-in-up inline-flex items-center gap-2 px-3 py-1 rounded-full glass-panel text-xs font-mono text-indigo-400 mb-6">
+              <div className="fade-in-up inline-flex items-center gap-2 px-3 py-1 rounded-full glass-panel text-sm font-mono text-indigo-400 mb-6">
                 <span className="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
                 西安科技大学 · 智能科学与技术专业
               </div>
@@ -80,7 +80,7 @@ function App() {
                   亢奔腾<br />
                   <span className="text-gradient">
                     智能科学与技术专业<br />
-                    前端开发者
+                    全栈开发者
                   </span>
                 </h1>
 
